@@ -259,7 +259,12 @@ export default function EventVideographyPage() {
             <Link href="/wedding-videography" className="text-purple-400 hover:text-purple-300 underline">
               wedding videography page
             </Link>
-            .
+            . If you are still working out what kind of coverage an event needs, our{' '}
+            <Link href="/videographer-in-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              videographer in Bahrain
+            </Link>{' '}
+            guide covers what to ask before you book, and how a filming schedule is built around
+            the running order of the day.
           </p>
 
           <h2 className="mt-14 text-3xl sm:text-4xl font-bold text-white">Event videography questions</h2>
