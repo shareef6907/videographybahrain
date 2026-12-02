@@ -248,6 +248,14 @@ export default function CorporateVideoPage() {
             the business is based, so the film is made on the ground in Bahrain rather than
             assembled from stock material.
           </p>
+          <p className="mt-4 text-gray-300 leading-relaxed">
+            If the shoot is still being planned, our{' '}
+            <Link href="/videographer-in-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              videographer in Bahrain
+            </Link>{' '}
+            guide explains what a videographer actually does on a corporate job, what to ask before
+            you book, and what we need from you in the brief so the day runs to plan.
+          </p>
 
           <h2 className="mt-14 text-3xl sm:text-4xl font-bold text-white">Corporate video questions</h2>
           <div className="mt-6 space-y-4">
