@@ -48,6 +48,9 @@ export function Footer() {
                 <li className="hover:text-purple-400 transition-colors">
                   <a href="/videographer-in-bahrain">Videographer in Bahrain</a>
                 </li>
+                <li className="hover:text-purple-400 transition-colors">
+                  <a href="/videography-bahrain">Videography Services in Bahrain</a>
+                </li>
                 <li className="hover:text-purple-400 transition-colors cursor-pointer">Documentary Filmmaking</li>
                 <li className="hover:text-purple-400 transition-colors cursor-pointer">TVC Advertisements</li>
               </ul>

@@ -57,7 +57,14 @@ export function Services() {
             >
               videographer in Bahrain
             </Link>
-            , including what to ask before you book.
+            , including what to ask before you book, or browse the full{' '}
+            <Link
+              href="/videography-bahrain"
+              className="text-purple-400 hover:text-purple-300 underline"
+            >
+              videography services in Bahrain
+            </Link>{' '}
+            overview.
           </p>
         </div>
 

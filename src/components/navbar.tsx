@@ -13,6 +13,7 @@ export function Navbar() {
     { name: 'Wedding Videography', href: '/wedding-videography' },
     { name: 'Event Videography', href: '/event-videography' },
     { name: 'Corporate Video', href: '/corporate-video' },
+    { name: 'Videography Bahrain', href: '/videography-bahrain' },
     { name: 'Portfolio', href: '/#portfolio' },
     { name: 'Contact', href: '/#contact' },
   ]
