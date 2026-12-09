@@ -208,6 +208,14 @@ export default function VideographerInBahrainPage() {
             . That page also covers conferences, concerts and exhibitions, and multi-cam live
             streaming for audiences watching from outside Bahrain.
           </p>
+          <p className="mt-4 text-gray-300 leading-relaxed">
+            For a broader look at everything we shoot, including television commercials,
+            documentary work, podcast filming and multi-camera live streaming, our{' '}
+            <Link href="/videography-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              videography services in Bahrain page
+            </Link>{' '}
+            maps out the full service list and how the work runs from brief to delivery.
+          </p>
 
           <h2 className="mt-14 text-3xl sm:text-4xl font-bold text-white">What to ask before you hire anyone</h2>
           <p className="mt-4 text-gray-300 leading-relaxed">
