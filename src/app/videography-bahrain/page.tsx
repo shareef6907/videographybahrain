@@ -200,8 +200,12 @@ export default function VideographyBahrainPage() {
             whoever is speaking at the time. Conferences, concerts, exhibitions and product
             launches each have moments that must be recorded cleanly, and getting them means
             knowing where to stand before it starts. Multi-camera live streaming is available for
-            audiences watching from outside Bahrain or from offices that cannot spare the room,
-            and the coverage plan for each of these formats is described on our{' '}
+            audiences watching from outside Bahrain or from offices that cannot spare the room.
+            The broadcast setup is set out in more detail on our{' '}
+            <Link href="/live-streaming-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              multi-cam live streaming in Bahrain
+            </Link>{' '}
+            page, and the coverage plan for each of these formats is described on our{' '}
             <Link href="/event-videography" className="text-purple-400 hover:text-purple-300 underline">
               event videography page
             </Link>

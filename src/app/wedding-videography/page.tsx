@@ -201,7 +201,11 @@ export default function WeddingVideographyPage() {
             ceremony and the reception, with more than one camera angle and clean audio, so
             relatives can watch the day as it happens and send their messages in real time.
             Streaming and filming are shot together, so the live feed and the finished film come
-            from the same crew and the same cameras.
+            from the same crew and the same cameras. The broadcast setup is described on our{' '}
+            <Link href="/live-streaming-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              multi-cam live streaming in Bahrain
+            </Link>{' '}
+            page.
           </p>
 
           <h2 className="mt-14 text-3xl sm:text-4xl font-bold text-white">How we work with you</h2>
