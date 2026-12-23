@@ -29,6 +29,7 @@ const services = [
     title: 'Multi-Cam Live Streaming',
     description: 'Professional live streaming services in Bahrain with multiple camera angles for events, conferences and virtual experiences.',
     icon: '📡',
+    href: '/live-streaming-bahrain',
   },
   {
     title: 'Podcast Filming',

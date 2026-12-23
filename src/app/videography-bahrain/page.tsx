@@ -205,6 +205,11 @@ export default function VideographyBahrainPage() {
             <Link href="/event-videography" className="text-purple-400 hover:text-purple-300 underline">
               event videography page
             </Link>
+            . The broadcast side of that work, including the switching and the audio path, has
+            its own{' '}
+            <Link href="/live-streaming-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              live streaming in Bahrain page
+            </Link>
             .
           </p>
 
