@@ -236,7 +236,12 @@ export default function EventVideographyPage() {
             family overseas. We run multi-cam live streaming with more than one camera angle and
             clean audio, so remote viewers watch the event as it happens rather than waiting for
             the recap. Streaming and filming are shot together, so the live feed and the finished
-            film come from the same crew and the same cameras.
+            film come from the same crew and the same cameras. The switching, the audio path and
+            the connection planning behind it are covered on our{' '}
+            <Link href="/live-streaming-bahrain" className="text-purple-400 hover:text-purple-300 underline">
+              live streaming in Bahrain page
+            </Link>
+            .
           </p>
 
           <h2 className="mt-14 text-3xl sm:text-4xl font-bold text-white">How we work with organisers</h2>
