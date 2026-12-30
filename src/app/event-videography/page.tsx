@@ -7,14 +7,14 @@ import { Footer } from '@/components/footer'
 export const metadata: Metadata = {
   title: 'Event Videography in Bahrain | Videography Bahrain',
   description:
-    'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work across Manama, Riffa and Muharraq.',
+    'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work.',
   alternates: {
     canonical: '/event-videography',
   },
   openGraph: {
     title: 'Event Videography in Bahrain | Videography Bahrain',
     description:
-      'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work across Manama, Riffa and Muharraq.',
+      'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work.',
     url: 'https://www.videographybahrain.com/event-videography',
     siteName: 'Videography Bahrain',
     type: 'article',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Event Videography in Bahrain | Videography Bahrain',
     description:
-      'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work across Manama, Riffa and Muharraq.',
+      'Event videography in Bahrain for conferences, concerts and corporate events. Multi-camera coverage, live streaming, crane and gimbal work.',
     images: ['/og-image.jpg'],
   },
 }
