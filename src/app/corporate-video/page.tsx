@@ -7,14 +7,14 @@ import { Footer } from '@/components/footer'
 export const metadata: Metadata = {
   title: 'Corporate Video Production Bahrain | Videography Bahrain',
   description:
-    'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training videos and product work filmed by a local crew.',
+    'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training and product videos shot locally.',
   alternates: {
     canonical: '/corporate-video',
   },
   openGraph: {
     title: 'Corporate Video Production Bahrain | Videography Bahrain',
     description:
-      'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training videos and product work filmed by a local crew.',
+      'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training and product videos shot locally.',
     url: 'https://www.videographybahrain.com/corporate-video',
     siteName: 'Videography Bahrain',
     type: 'article',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Corporate Video Production Bahrain | Videography Bahrain',
     description:
-      'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training videos and product work filmed by a local crew.',
+      'Corporate video production in Bahrain for companies in Manama, Riffa and Muharraq. Brand films, interviews, training and product videos shot locally.',
     images: ['/og-image.jpg'],
   },
 }
